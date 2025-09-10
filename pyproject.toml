@@ -1,0 +1,16 @@
+[project]
+name = "log-classification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.116.1",
+    "groq>=0.31.1",
+    "joblib>=1.5.2",
+    "pandas>=2.3.2",
+    "python-dotenv>=1.1.1",
+    "scikit-learn>=1.7.2",
+    "sentence-transformers>=5.1.0",
+]
