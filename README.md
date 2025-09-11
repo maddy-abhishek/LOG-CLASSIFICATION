@@ -1,8 +1,8 @@
-Log Classification With Hybrid Classification Framework
+# Log Classification With Hybrid Classification Framework
 
 This project implements a hybrid log classification system, combining three complementary approaches to handle varying levels of complexity in log patterns. The classification methods ensure flexibility and effectiveness in processing predictable, complex, and poorly-labeled data patterns.
 
-Classification Approaches-
+# Classification Approaches-
 
 1.Regular Expression (Regex):
 
@@ -24,7 +24,7 @@ Classification Approaches-
 
 
 
-Folder Structure-
+# Folder Structure-
 
 1.training/:
 
@@ -46,12 +46,12 @@ Folder Structure-
 
 
 
-Usage
+# Usage
 
 Upload a CSV file containing logs to the FastAPI endpoint for classification. Ensure the file has the following columns:
 
--source
+   -source
 
--log_message
+   -log_message
 
 The output will be a CSV file with an additional column target_label, which represents the classified label for each log entry.
