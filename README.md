@@ -6,9 +6,9 @@ This project implements a hybrid log classification system, combining three comp
 
 1.Regular Expression (Regex):
 
-   -Handles the most simplified and predictable patterns.
+   - Handles the most simplified and predictable patterns.
    
-   -Useful for patterns that are easily captured using predefined rules.
+   - Useful for patterns that are easily captured using predefined rules.
 
 2.Sentence Transformer + Logistic Regression:
 
@@ -18,9 +18,9 @@ This project implements a hybrid log classification system, combining three comp
 
 3.LLM (Large Language Models):
 
-   -Used for handling complex patterns when sufficient labeled training data is not available.
+   - Used for handling complex patterns when sufficient labeled training data is not available.
    
-   -Provides a fallback or complementary approach to the other methods.
+   - Provides a fallback or complementary approach to the other methods.
 
 
 
@@ -28,13 +28,13 @@ This project implements a hybrid log classification system, combining three comp
 
 1.training/:
 
-  -Contains the code for training models using Sentence Transformer and Logistic Regression.
+  - Contains the code for training models using Sentence Transformer and Logistic Regression.
   
-  -Includes the code for regex-based classification.
+  - Includes the code for regex-based classification.
 
 2.models/:
 
-  -Stores the saved models, including Sentence Transformer embeddings and the Logistic Regression model.
+  - Stores the saved models, including Sentence Transformer embeddings and the Logistic Regression model.
 
 3.resources/:
 
@@ -42,7 +42,7 @@ This project implements a hybrid log classification system, combining three comp
 
 4.Root Directory:
 
-  -Contains the FastAPI server code (server.py).
+  - Contains the FastAPI server code (server.py).
 
 
 
@@ -50,8 +50,8 @@ This project implements a hybrid log classification system, combining three comp
 
 Upload a CSV file containing logs to the FastAPI endpoint for classification. Ensure the file has the following columns:
 
-   -source
+   - source
 
-   -log_message
+   - log_message
 
 The output will be a CSV file with an additional column target_label, which represents the classified label for each log entry.
